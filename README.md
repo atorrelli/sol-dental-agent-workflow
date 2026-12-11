@@ -5,7 +5,7 @@ cooperating AI agents with a human approving every outbound reply. Built to
 explore how to make an LLM workflow reliable and safe enough for a real business
 inbox — not a demo that works on easy cases and breaks on the tricky 10%.
 
-**[▶ Live demo](DEMO_URL_PENDIENTE — reemplazar con la URL de Netlify)** · Single-file web app · Fictional data, nothing is ever sent.
+**[▶ Live demo](https://sol-dental-agent-workflow.netlify.app)** · Single-file web app · Fictional data, nothing is ever sent.
 
 ## The problem
 
